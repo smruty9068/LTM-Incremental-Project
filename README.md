@@ -1,4 +1,4 @@
-# 🧠 KnowledgeHub
+# KnowledgeHub
 ### Intelligent Insurance Claims Assistant | RAG • Multi-Agent AI • Human-in-the-Loop
 
 KnowledgeHub is an AI-powered insurance knowledge and claims assistance system that combines **Retrieval-Augmented Generation (RAG)**, **multi-agent workflows**, and **human-in-the-loop (HITL) decision-making**.
@@ -9,9 +9,9 @@ Built with Python, LangChain, LangGraph, Google Gemini, ChromaDB, FastAPI, and S
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 🔍 1. Retrieval-Augmented Generation (RAG)
+### 1. Retrieval-Augmented Generation (RAG)
 - Document ingestion, normalization, and chunking
 - Semantic search using Gemini embeddings
 - Persistent vector storage with ChromaDB
@@ -23,7 +23,7 @@ Built with Python, LangChain, LangGraph, Google Gemini, ChromaDB, FastAPI, and S
 - Context-aware question answering
 - Query normalization and conversational memory
 
-### 🤖 2. Multi-Agent Architecture
+### 2. Multi-Agent Architecture
 KnowledgeHub organizes specialized components to handle different responsibilities.
 
 | Component | Responsibility |
@@ -35,28 +35,28 @@ KnowledgeHub organizes specialized components to handle different responsibiliti
 
 The architecture separates policy reasoning, evidence processing, and claim assessment to improve modularity and maintainability.
 
-### 📋 3. Insurance Claim Assessment
+### 3. Insurance Claim Assessment
 - Claim lookup and validation
 - Policy-based claim evaluation
 - Structured assessment results
 - Business-rule validation
 - Claim review and decision support
 
-### 👤 4. Human-in-the-Loop (HITL)
+### 4. Human-in-the-Loop (HITL)
 - Human review of claim assessments
 - Approval and rejection workflows
 - LangGraph-based workflow orchestration
 - Review status management
 - Audit logging of review actions
 
-### 💬 5. Conversational AI
+### 5. Conversational AI
 - Multi-turn conversations
 - Session-based conversational memory
 - Context-aware retrieval
 - Follow-up question handling
 - Grounded answers with source references
 
-### 📊 6. Interactive Dashboard
+### 6. Interactive Dashboard
 Built using Streamlit.
 
 - Chat interface for policy questions
@@ -67,7 +67,7 @@ Built using Streamlit.
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
                     USER
@@ -109,7 +109,7 @@ Built using Streamlit.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Category | Technologies |
 |----------|-------------|
@@ -129,7 +129,7 @@ Built using Streamlit.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 KnowledgeHub/
@@ -162,7 +162,7 @@ KnowledgeHub/
 
 ---
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
 
@@ -233,7 +233,7 @@ Use the actual variable names documented in `.env.example`.
 
 ---
 
-## 🚀 Running the Application
+## Running the Application
 
 ### Start the Streamlit Interface
 
@@ -259,7 +259,7 @@ uvicorn knowledgehub.api.main:app --reload
 
 ---
 
-## 🔄 Application Workflow
+## Application Workflow
 
 ### Workflow 1: Policy Question Answering
 
@@ -285,7 +285,7 @@ uvicorn knowledgehub.api.main:app --reload
 
 ---
 
-## 🧪 Testing
+## Testing
 
 KnowledgeHub includes unit, integration, and evaluation tests.
 
@@ -323,7 +323,7 @@ The evaluation scripts help assess retrieval quality and answer generation behav
 
 ---
 
-## 🔐 Security and Reliability
+## Security and Reliability
 
 The project incorporates several safeguards:
 
@@ -340,7 +340,7 @@ The project incorporates several safeguards:
 
 ---
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 This project demonstrates practical experience with:
 
@@ -358,7 +358,7 @@ This project demonstrates practical experience with:
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Automated retrieval quality monitoring
 - Improved agent observability and tracing
@@ -370,7 +370,7 @@ This project demonstrates practical experience with:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Smrutymayee Rout**
 
@@ -380,7 +380,7 @@ Interested in building practical AI applications using RAG, LLMs, AI agents, and
 
 ---
 
-## 📌 Project Status
+## Project Status
 
 **Active Development / Learning Project**
 
@@ -388,4 +388,4 @@ KnowledgeHub demonstrates the integration of retrieval systems, generative AI, w
 
 ---
 
-⭐ If you find this project interesting, consider starring the repository!
+If you find this project interesting, consider starring the repository!
